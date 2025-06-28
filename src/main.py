@@ -6,6 +6,12 @@ from screens.amount_input import AmountInputScreen
 from screens.pin_input import PinInputScreen
 from styles.theme_manager import ThemeManager, ThemeSwitcher
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+# just a test
+
 class ATMApp(QMainWindow):
     def __init__(self):
         super().__init__()

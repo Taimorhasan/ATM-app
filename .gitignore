@@ -25,10 +25,8 @@ MANIFEST
 venv/
 .venv/
 env/
-.env
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -42,11 +40,11 @@ env/
 logs/
 
 # Dotenv
-.env
-.env.local
 
 # Development files
 .qodo
 
 *txt
 *.txt
+config.bat
+node_modules
